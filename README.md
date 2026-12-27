@@ -25,8 +25,8 @@
       <p><a href="https://tamim-development.github.io/barq-browser.html"><b>Download · تحميل</b></a></p>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="https://tamim-development.github.io/pc-doctor.html"><img src="https://tamim-development.github.io/img/doctor-en.png" alt="PC Doctor"></a>
-      <h3>PC Doctor<br>طبيب الحاسبة</h3>
+      <a href="https://tamim-development.github.io/pc-doctor.html"><img src="https://tamim-development.github.io/img/doctor-en.png" alt="Barq Doctor"></a>
+      <h3>Barq Doctor<br>برق دكتور</h3>
       <p>فحص الحاسوب وتنظيفه<br>PC check-up and safe clean-up</p>
       <p><a href="https://tamim-development.github.io/pc-doctor.html"><b>Download · تحميل</b></a></p>
     </td>
