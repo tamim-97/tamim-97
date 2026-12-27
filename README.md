@@ -1,4 +1,4 @@
-<p align="center"><a href="https://tamim-development.github.io/"><img src="banner.png" width="100%" alt="tamim | Software development"></a></p>
+<p align="center"><a href="https://tamim-development.github.io/"><img src="banner.png" width="100%" alt="Tamim Barq | Software development"></a></p>
 
 <h3 align="center">برامج ويندوز ومواقع ويب وبوتات وخوادم</h3>
 <p align="center">Windows apps, websites, bots and servers</p>
@@ -25,7 +25,7 @@
       <p><a href="https://tamim-development.github.io/barq-browser.html"><b>Download · تحميل</b></a></p>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="https://tamim-development.github.io/pc-doctor.html"><img src="https://tamim-development.github.io/img/doctor-en.png" alt="Tamim PC Doctor"></a>
+      <a href="https://tamim-development.github.io/pc-doctor.html"><img src="https://tamim-development.github.io/img/doctor-en.png" alt="PC Doctor"></a>
       <h3>PC Doctor<br>طبيب الحاسبة</h3>
       <p>فحص الحاسوب وتنظيفه<br>PC check-up and safe clean-up</p>
       <p><a href="https://tamim-development.github.io/pc-doctor.html"><b>Download · تحميل</b></a></p>
